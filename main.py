@@ -6,7 +6,7 @@ from pathlib import Path
 
 ENTRY = (
     "I'll eat the peas if they stop looking at me, you read the "
-    "dinosaur book twice, and bedtime waits outside like a good boy."
+    "dinosaur book twice, and bedtime waits outside like a baby."
 )
 CAP = 120
 
