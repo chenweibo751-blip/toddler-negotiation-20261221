@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "I'll eat three peas if they stop looking at me, you read the "
-    "dinosaur book twice, and bedtime waits outside."
+    "I'll eat the peas if they stop looking at me, you read the "
+    "dinosaur book twice, and bedtime waits outside like a good boy."
 )
 CAP = 120
 
